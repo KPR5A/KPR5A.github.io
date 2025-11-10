@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KPR5A blog</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="hud-grid"></div>
+  <div class="hud-scan" aria-hidden="true"></div>
+
+  <div class="container">
+    <header class="header">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">
+          <!-- simple neon glyph: 0x41 0x90 -->
+      <!--    <svg viewBox="0 0 64 64" width="44" height="44" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2" y="2" width="60" height="60" rx="8" stroke="rgba(111,232,255,0.18)" stroke-width="1.5"></rect>
+            <path d="M12 44 L20 20 L28 44" stroke="#9d7bff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="48" cy="22" r="6" stroke="#6fe8ff" stroke-width="2.2" />
+          </svg>   -->
+        </div>
+        <div>
+          <h1>KPR5A blog</h1>
+          <p>C O M P U T E R S</p>
+        </div>
+      </div>
+
+
+       <!-- System status + small terminal-like prompt (visual only) -->
+      <div class="meta" aria-hidden="false">
+        <div class="sys-bar">
+          <!-- static status line -->
+          <div style="font-size:10px; color:var(--muted);">KPR5A blog &gt; ONLINE &nbsp;|&nbsp; © KPR5A &gt;&gt;</div>
+
+          <!-- dynamic typed prompt (visual only) -->
+          <div class="sys-term" role="status" aria-live="polite">
+            <div class="sys-cmd" id="sys-typed" aria-hidden="false"></div>
+            <div class="sys-caret" aria-hidden="true"></div>
+          </div>
+        </div>
+
+
+      
+      <div class="meta">
+        <span class="role">  </span>
+        <small>  </small>
+      </div>
+    </header>
+
+    <nav class="nav">
+      <a class="active" href="index.html">Blog</a>
+      <a href="about.html">About</a>
+    </nav>
+
+    <main>
+      <article class="card">
+        <h3>Simulating </h3>
+        <p>....abcd</p>
+        <a class="readmore" href="posts/post001.html">Read More →</a>
+      </article>
+
+      <article class="card">
+        <h3>Ransomware Simulation</h3>
+        <p>....abcd</p>
+        <a class="readmore" href="posts/post002.html">Read More →</a>
+      </article>
+    </main>
+
+    <footer>
+      <p>© KPR5A – Ghost Mode Interface</p>
+    </footer>
+  </div>
+  <!-- load consolidated site JS from root -->
+<!-- <script src="/js/site.js" defer></script>  -->
+</body>
+</html>
